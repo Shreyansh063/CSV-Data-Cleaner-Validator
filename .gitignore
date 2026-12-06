@@ -1,0 +1,25 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python bytecode and cache directories
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test and lint caches
+.pytest_cache/
+.ruff_cache/
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# Generated CSV outputs and validation reports
+sample_data/*_cleaned.csv
+sample_data/*_report.txt
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
