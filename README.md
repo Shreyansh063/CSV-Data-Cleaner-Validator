@@ -49,8 +49,8 @@ The application uses only Python's standard library at runtime.
 Clone the repository:
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd <YOUR_REPOSITORY_FOLDER>
+git clone <[CSV-Data-Cleaner-Validator](https://github.com/Shreyansh063/CSV-Data-Cleaner-Validator.git)>
+cd <CSV-Data-Cleaner-Validator>
 ```
 
 ### 1. Preview validation results
